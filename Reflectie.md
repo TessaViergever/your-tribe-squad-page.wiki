@@ -1,19 +1,20 @@
 > 22 september 2022
 
 ## Situatie 
-De opdracht luidde alsvolgt om een overzichtspagina te bouwen voor onze squad.
-Samen met Tessa Viergever, Michelle Hendriks & Luuk Brauchmann gingen we aan de slag. We richtten de dag alsvolgt in: een aftrap met een check-in, tussentijdse besprekingen en een check-out.
-Tot slot kregen wij als team een nieuw lid erbij op 22 september, genaamd Tom Poortman.
+
+De opdracht vanuit FDND was het creëren van een overzichtspagina voor onze squad. Stefan, Michelle en ik zijn in eerste instantie samen gestart met dit project. Luuk sloot een dag later bij ons aan. Het leek ons een goed idee om dagelijks een gezamelijke check-in te doen en de dag af te sluiten met een check-out. Uiteraard ook gedurende dag voldoende ruimte voor vragen/feedback etc. Op de voorlaatste dag voor de deadline sloot ook Tom bij onze projectgroep aan. 
+
 
 ## Taak
-We maakten af spraken via Miro en vulde hierin het Team Canvas. 
-Ik nam de rol als Teamleader op mij en kreeg een centrale rol waar onze sourcecode opgeslagen was en mijn teamleden het vanaf konden forken. 
+We hebben gebruik gemaakt van Miro om een moodboard en Team Canvas in te vullen om overzicht te krijgen in rolverdeling van ons team en ontwerp van onze squadpage.
+
 
 ## Actie
-Omdat Luuk en ik van ons team de meeste kennis en vaardigheden in huis hadden, hebben wij een groot aandeel in het project aan overgehouden. Tessa en Michelle kregen hierdoor de ruimte om zich breed te oriënteren. Zij kregen beide 
-Omdat Tom last-miute bij ons team voegde, kreeg hij de taak om de site te analyseren en issues te plaatsen om zo het resultaat nog beter te maken.
+
+Luuk en Stefan hadden door hun vooropleiding al meer inhoudelijke kennis dan Michelle en ik. We hebben daarom gezamelijk besloten dat Michelle en ik in eigen aparte mappen konden werken aan een eigen versie van de squadpage. Hierdoor is het eindresultaat van de Squad Page vergelijkbaar met hoe we het voor ogen hadden en hebben Luuk en Stefan de voor hen uitdagende taken op zich kunnen nemen. Tom heeft de taak op zich genomen om de site te analyseren en issues te plaatsen. Dit kon potentieel het eindresultaat van onze Squadpage kon verbeteren.
 
 ## Resultaat
+
 Het resultaat is exact als wat wij hadden afgesproken en ontworpen. 
 Iedereen heeft goed zijn functie uitgevoerd. Het product wat wij hebben opgeleverd is zeker out-of-the-box.
 
