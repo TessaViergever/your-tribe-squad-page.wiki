@@ -26,6 +26,8 @@ Eindschets:
 Vanuit de bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele moodboard is de eindschets tot stand gekomen.
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 55 14" src="https://user-images.githubusercontent.com/89298385/190638336-f749e24e-8fda-4a62-9c8c-46da376cfb7b.png">
 
+Naast gezamelijke schetsen hebben we als deeltaak ook een responsive design schets gemaakt. Meer informatie hierover op:
+https://github.com/TessaViergever/your-tribe-squad-page/wiki/Responsive-Design
 
 
 ### Bouwen
