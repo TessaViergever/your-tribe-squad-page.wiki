@@ -1,41 +1,63 @@
 ### Analyseren
-Voordat we gingen ontwerpen had ons team unaniem besloten om in een ruimte-achtig thema onze overzichtspagina. 
-Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pagina. Daarin kregen we allemaal een goed beeld van welke stijl we wilden uitstralen naar de gebruiker toe.
+Tijdens het analyseren heeft ons team unaniem besloten dat een space/futuristisch thema tof zou zijn voor onze Squadpage. Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pagina. Daarin kregen we allemaal een goed beeld van welke stijl we wilden uitstralen naar de gebruiker toe. Onderstaande link geeft meer informatie over deze taak.
 
-
-
+https://github.com/TessaViergever/your-tribe-squad-page/wiki/Team-Canvas
 
 
 ### Ontwerpen 
 
-Onderstaande schets is van Tessa. Hier zie je een spiraalvormige carousel waarop de profielfoto's van onze squadgenoten van klein naar groot in beeld komen d.m.v. scroll of tab. Eventueel nog een zoekfunctie om op naam te zoeken of een side menu waarin je de namen van alle studenten kunt vinden.
+Onderstaande schets is van mij. Hier zie je een spiraalvormige carousel waarop de profielfoto's van onze squadgenoten van klein naar groot in beeld komen d.m.v. scrol/tab. Eventueel nog een zoekfunctie om op naam te zoeken of een side menu waarin je de namen van alle studenten kunt vinden.
 <img width="720" alt="Schets-Squad-Page" src="https://user-images.githubusercontent.com/112861180/191479933-aabd5644-fbcf-42eb-b622-14368be3f2f0.jpeg">
 
-Schets Michelle: In de sketch zie je een maan midden in het midden van het scherm. Hierom heen zweven allemaal planeten, waarin de mugshots worden weergeven. De platen draaien rond de maand heen. 
+Schets Michelle: In de sketch zie je een maan midden in het midden van het scherm. Hierom heen zweven allemaal planeten, waarin de mugshots worden weergeven. De platen draaien rond de maan heen. 
 
 <img width="720" alt="Screenshot 2022-09-21 at 12 06 56" src="https://user-images.githubusercontent.com/106346778/191771565-e1f9317b-7ecc-44f4-a6d4-0aa1e6aed0f7.png">
-
-
-
 
 
 Twee onderstaande schetsen zijn van Stefan. 
 
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 38 12" src="https://user-images.githubusercontent.com/89298385/190638307-3851b53d-eaa1-4e78-b797-3d2356966a23.png">
-
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 38 21" src="https://user-images.githubusercontent.com/89298385/190638327-871a91cb-ab53-43d1-b0ff-5ae198170bd0.png">
-
 
 
 Luuk was in deze fase nog geen onderdeel van ons team en heeft daarom geen schets. 
 
-### Eindschets 
-Individueel heeft elk teamlid schetsen gemaakt. <br>Vanuit de bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele moodboard is de eindschets tot stand gekomen.
+Eindschets:
+Vanuit de bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele moodboard is de eindschets tot stand gekomen.
 <img width="720" alt="Schermafbeelding 2022-09-12 om 12 55 14" src="https://user-images.githubusercontent.com/89298385/190638336-f749e24e-8fda-4a62-9c8c-46da376cfb7b.png">
 
 
 
-### Coderen
+### Bouwen
+
+
+Het bouwen van de uiteindelijke squad page heb ik niet aan bijgedragen. Wel heb ik een eigen versie van de squadpage gemaakt zodat ik daarin kon experimenteren met zelf bouwen en onderzoeken wat de code van Stefan en Luuk deed. Werken in een aparte map voelde veiliger omdat ik op die manier niet het werk van Luuk of Stefan ongedaan zou maken. 
+
+Mijn uitprobeersel was om een neon effect rondom de profielfoto's te krijgen. Dit is me gelukt, alleen wel op iedere foto tegelijk én op de zon. Dit was niet helemaal de bedoeling maar al met al wel tevreden dat het enigszins lukte. Hier zie je het stukje CSS dat ik gebruikt heb.
+
+``.oval img{
+    border-radius: 50%;
+    transform: skew(-180deg);
+    width: 4em;
+    height: 4em;
+    object-fit: cover;
+    transition: 0.5s ease-in-out;
+    margin: 10px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 4px 4px rgb(255, 99, 219);
+    animation: glow 1.5s linear infinite alternate;
+  }
+``
+
+`` @keyframes glow{
+    to {
+      box-shadow: 0px 0px 30px 20px rgb(30, 30, 114);
+    }
+``
+
+
+Hieronder meer informatie over de algemene bouwfase.
+
 Het coderen ging vrij vlekkeloos. Luuk en Stefan bouwden in de root map aan de site en wisten zo een geanimeerde sterrenhemel te ontwikkelen met Javascript en een zonnestelsel te laten bewegen dankzij CSS. Tessa en Michelle experimenteerden in een map lager hoe sommige elementen beïnvloedbaar zijn en pastte elementen aan hoe zij reageerde. 
 <br><br>
 Tijdens het ontwikkelen bouwde Luuk een landingssection waar doormiddel van scrollen de gebruiker op de zonnestelsel section kwam. Echter werkte het scrollen niet nadat we het op meerdere apparaten hadden uitgeprobeerd.
@@ -48,6 +70,11 @@ De bovenstaande code genereert het glow effect wanneer de gebruiker over een stu
 
 
 ### Integreren
+
+Aan het integratieproces heb ik zelf geen bijdrage geleverd. Wel heb ik aangegeven dat ik graag mee wilde kijken bij het mergeconflict om eens te zien hoe dit eruit ziet. Ik begrijp nog niet helemaal hoe dit werkt en hoe je conflicten oplost maar het was wel prettig om het in ieder geval een keer gezien te hebben.
+
+Hieronder het integratieproces dat Luuk en Stefan hebben uitgevoerd.
+
 Tijdens het integreren ontstond er een merge conflict waarbij in de live code bij Luuk een error ontstond. Dit hebben we opgelost door de code handmatig aan te passen. Voor de toekomst is het handig hierin een manier te vinden om parallel naast elkaar te coderen zonder grote impact te leveren op elkaars werk. 
 <br><br>
 <img width="970" alt="Schermafbeelding 2022-09-19 om 15 10 34" src="https://user-images.githubusercontent.com/89298385/191025618-c882b123-652f-4167-a1d1-58903ba7a19c.png">
@@ -63,6 +90,9 @@ De meeste fouten waren het verkeerd linken van Javascript bestanden,
 
 
 ### Testen
+
+In de testfase heb ik geen uitvoerende rol gespeeld. Wel heb ik meegedacht over hoe we de resultaten van Pagespeed Insight beter konden krijgen. Mijn idee hierover was om de afbeeldingen "kleiner" te maken. Deze stonden namelijk nog op de originele resoluties en het kost tijd om dat allemaal in te laden terijl het niet nodig is om de foto's in die kwaliteit aan te bieden. Stefan heeft dit vervolgens verder opgepakt. 
+
 Bij het testen van de overzichtspagina maakte ons team gebruik van Google Pagespeed Insight om de snelheid van het laden van de website te testen. Dit was de eerste test en verrassend genoeg gaf die een resultaat van 74%. Omdat we de originele mugshots hebben gebruikt (en deze een resolutie van c.a. 3000 x 2000 pixels per foto had) vertraagde de site met 10 seconden.
 <br>
 ![Schermafbeelding 2022-09-15 om 21 13 42](https://user-images.githubusercontent.com/89298385/190636730-6813aade-8727-4133-8a2b-ed2f81399efc.png)
