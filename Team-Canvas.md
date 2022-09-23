@@ -1,7 +1,6 @@
-Deze opdracht is done als:
+_Deze opdracht is done als:_
 
-✔Je hebt het canvas ingevuld en toegevoegd aan de wiki van de repository waar jullie in samenwerken.
-------------------------------
+_✔Je hebt het canvas ingevuld en toegevoegd aan de wiki van de repository waar jullie in samenwerken._
 
 
 Aan het begin van de week stelden we binnen Miro een Team Canvas op. 
