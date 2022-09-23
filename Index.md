@@ -1,3 +1,9 @@
+_ ✔Je hebt gewerkt volgens de verschillende fases van de development-lifecycle_
+ _✔je hebt als team het proces (ontwerpbeslissingen, schetsen, inzichten en testresultaten) gedocumenteerd in de Wiki_
+ _✔de squad page staat op Github en heeft een live url_
+
+
+
 ### Analyseren
 Tijdens het analyseren heeft ons team unaniem besloten dat een space/futuristisch thema tof zou zijn voor onze Squadpage. Om dit concept visueel te maken, stelde we een moodboard op binnen onze Miro pagina. Daarin kregen we allemaal een goed beeld van welke stijl we wilden uitstralen naar de gebruiker toe. Onderstaande link geeft meer informatie over deze taak.
 
