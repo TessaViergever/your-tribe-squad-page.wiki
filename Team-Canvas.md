@@ -1,3 +1,9 @@
+Deze opdracht is done als:
+
+✔Je hebt het canvas ingevuld en toegevoegd aan de wiki van de repository waar jullie in samenwerken.
+------------------------------
+
+
 Aan het begin van de week stelden we binnen Miro een Team Canvas op. 
 Deze maakten we naar inspiratie van het college. Zowel gezamelijk als individueel hebben we onze wensen, vaardigheden en rollen binnen de task ingevuld.
 
