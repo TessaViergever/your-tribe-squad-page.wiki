@@ -31,7 +31,7 @@ Vanuit de bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele m
 ### Bouwen
 
 
-_Het bouwen van de uiteindelijke squad page heb ik niet aan bijgedragen. Wel heb ik een eigen versie van de squadpage gemaakt zodat ik daarin kon experimenteren met zelf bouwen en onderzoeken wat de code van Stefan en Luuk deed. Werken in een aparte map voelde veiliger omdat ik op die manier niet het werk van Luuk of Stefan ongedaan zou maken. _
+_Het bouwen van de uiteindelijke squad page heb ik niet aan bijgedragen. Wel heb ik een eigen versie van de squadpage gemaakt zodat ik daarin kon experimenteren met zelf bouwen en onderzoeken wat de code van Stefan en Luuk deed. Werken in een aparte map voelde veiliger omdat ik op die manier niet het werk van Luuk of Stefan ongedaan zou maken._
 
 _Mijn uitprobeersel was om een neon effect rondom de profielfoto's te krijgen. Dit is me gelukt, alleen wel op iedere foto tegelijk én op de zon. Dit was niet helemaal de bedoeling maar al met al wel tevreden dat het enigszins lukte. Hier zie je het stukje CSS dat ik gebruikt heb._
 
