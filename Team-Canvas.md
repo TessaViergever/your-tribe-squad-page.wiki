@@ -1,8 +1,3 @@
-
-## S1W2 · Team Canvas
-
-> 12 september 2022<br>
-
 Aan het begin van de week stelden we binnen Miro een Team Canvas op. 
 Deze maakten we naar inspiratie van het college. Zowel gezamelijk als individueel hebben we onze wensen, vaardigheden en rollen binnen de task ingevuld.
 
