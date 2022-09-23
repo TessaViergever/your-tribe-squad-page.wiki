@@ -91,7 +91,7 @@ De meeste fouten waren het verkeerd linken van Javascript bestanden,
 
 ### Testen
 
-_In de testfase heb ik geen uitvoerende rol gespeeld. Wel heb ik meegedacht over hoe we de resultaten van Pagespeed Insight beter konden krijgen. Mijn idee hierover was om de afbeeldingen "kleiner" te maken. Deze stonden namelijk nog op de originele resoluties en het kost tijd om dat allemaal in te laden terwijl het niet nodig is om de foto's in die kwaliteit aan te bieden. Stefan heeft dit vervolgens verder opgepakt. _
+_In de testfase heb ik geen uitvoerende rol gespeeld. Wel heb ik meegedacht over hoe we de resultaten van Pagespeed Insight beter konden krijgen. Mijn idee hierover was om de afbeeldingen "kleiner" te maken. Deze stonden namelijk nog op de originele resoluties en het kost tijd om dat allemaal in te laden terwijl het niet nodig is om de foto's in die kwaliteit aan te bieden. Stefan heeft dit vervolgens verder opgepakt._
 
 Bij het testen van de overzichtspagina maakte ons team gebruik van Google Pagespeed Insight om de snelheid van het laden van de website te testen. Dit was de eerste test en verrassend genoeg gaf die een resultaat van 74%. Omdat we de originele mugshots hebben gebruikt (en deze een resolutie van c.a. 3000 x 2000 pixels per foto had) vertraagde de site met 10 seconden.
 <br>
