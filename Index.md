@@ -1,5 +1,5 @@
-_✔Je hebt gewerkt volgens de verschillende fases van de development-lifecycle_
- _✔je hebt als team het proces (ontwerpbeslissingen, schetsen, inzichten en testresultaten) gedocumenteerd in de Wiki_
+_✔Je hebt gewerkt volgens de verschillende fases van de development-lifecycle_ <br>
+ _✔je hebt als team het proces (ontwerpbeslissingen, schetsen, inzichten en testresultaten) gedocumenteerd in de Wiki_<br>
  _✔de squad page staat op Github en heeft een live url_
 
 
