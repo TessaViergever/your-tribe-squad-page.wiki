@@ -6,7 +6,7 @@ https://github.com/TessaViergever/your-tribe-squad-page/wiki/Team-Canvas
 
 ### Ontwerpen 
 
-Onderstaande schets is van mij. Hier zie je een spiraalvormige carousel waarop de profielfoto's van onze squadgenoten van klein naar groot in beeld komen d.m.v. scrol/tab. Eventueel nog een zoekfunctie om op naam te zoeken of een side menu waarin je de namen van alle studenten kunt vinden.
+_Onderstaande schets is van mij. Hier zie je een spiraalvormige carousel waarop de profielfoto's van onze squadgenoten van klein naar groot in beeld komen d.m.v. scrol/tab. Eventueel nog een zoekfunctie om op naam te zoeken of een side menu waarin je de namen van alle studenten kunt vinden._
 <img width="720" alt="Schets-Squad-Page" src="https://user-images.githubusercontent.com/112861180/191479933-aabd5644-fbcf-42eb-b622-14368be3f2f0.jpeg">
 
 Schets Michelle: In de sketch zie je een maan midden in het midden van het scherm. Hierom heen zweven allemaal planeten, waarin de mugshots worden weergeven. De platen draaien rond de maan heen. 
@@ -31,9 +31,9 @@ Vanuit de bovenstaande schetsen en de toegevoegde afbeeldingen aan het visuele m
 ### Bouwen
 
 
-Het bouwen van de uiteindelijke squad page heb ik niet aan bijgedragen. Wel heb ik een eigen versie van de squadpage gemaakt zodat ik daarin kon experimenteren met zelf bouwen en onderzoeken wat de code van Stefan en Luuk deed. Werken in een aparte map voelde veiliger omdat ik op die manier niet het werk van Luuk of Stefan ongedaan zou maken. 
+_Het bouwen van de uiteindelijke squad page heb ik niet aan bijgedragen. Wel heb ik een eigen versie van de squadpage gemaakt zodat ik daarin kon experimenteren met zelf bouwen en onderzoeken wat de code van Stefan en Luuk deed. Werken in een aparte map voelde veiliger omdat ik op die manier niet het werk van Luuk of Stefan ongedaan zou maken. _
 
-Mijn uitprobeersel was om een neon effect rondom de profielfoto's te krijgen. Dit is me gelukt, alleen wel op iedere foto tegelijk én op de zon. Dit was niet helemaal de bedoeling maar al met al wel tevreden dat het enigszins lukte. Hier zie je het stukje CSS dat ik gebruikt heb.
+_Mijn uitprobeersel was om een neon effect rondom de profielfoto's te krijgen. Dit is me gelukt, alleen wel op iedere foto tegelijk én op de zon. Dit was niet helemaal de bedoeling maar al met al wel tevreden dat het enigszins lukte. Hier zie je het stukje CSS dat ik gebruikt heb._
 
 ``.oval img{
     border-radius: 50%;
@@ -71,7 +71,7 @@ De bovenstaande code genereert het glow effect wanneer de gebruiker over een stu
 
 ### Integreren
 
-Aan het integratieproces heb ik zelf geen bijdrage geleverd. Wel heb ik aangegeven dat ik graag mee wilde kijken bij het mergeconflict om eens te zien hoe dit eruit ziet. Ik begrijp nog niet helemaal hoe dit werkt en hoe je conflicten oplost maar het was wel prettig om het in ieder geval een keer gezien te hebben.
+_Aan het integratieproces heb ik zelf geen bijdrage geleverd. Wel heb ik aangegeven dat ik graag mee wilde kijken bij het mergeconflict om eens te zien hoe dit eruit ziet. Ik begrijp nog niet helemaal hoe dit werkt en hoe je conflicten oplost maar het was wel prettig om het in ieder geval een keer gezien te hebben._
 
 Hieronder het integratieproces dat Luuk en Stefan hebben uitgevoerd.
 
@@ -91,7 +91,7 @@ De meeste fouten waren het verkeerd linken van Javascript bestanden,
 
 ### Testen
 
-In de testfase heb ik geen uitvoerende rol gespeeld. Wel heb ik meegedacht over hoe we de resultaten van Pagespeed Insight beter konden krijgen. Mijn idee hierover was om de afbeeldingen "kleiner" te maken. Deze stonden namelijk nog op de originele resoluties en het kost tijd om dat allemaal in te laden terijl het niet nodig is om de foto's in die kwaliteit aan te bieden. Stefan heeft dit vervolgens verder opgepakt. 
+_In de testfase heb ik geen uitvoerende rol gespeeld. Wel heb ik meegedacht over hoe we de resultaten van Pagespeed Insight beter konden krijgen. Mijn idee hierover was om de afbeeldingen "kleiner" te maken. Deze stonden namelijk nog op de originele resoluties en het kost tijd om dat allemaal in te laden terwijl het niet nodig is om de foto's in die kwaliteit aan te bieden. Stefan heeft dit vervolgens verder opgepakt. _
 
 Bij het testen van de overzichtspagina maakte ons team gebruik van Google Pagespeed Insight om de snelheid van het laden van de website te testen. Dit was de eerste test en verrassend genoeg gaf die een resultaat van 74%. Omdat we de originele mugshots hebben gebruikt (en deze een resolutie van c.a. 3000 x 2000 pixels per foto had) vertraagde de site met 10 seconden.
 <br>
